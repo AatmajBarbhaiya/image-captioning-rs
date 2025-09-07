@@ -1,0 +1,45 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & misc
+*.log
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Data/artifacts (keep raw if you want)
+data/processed/
+data/stats/
+# uncomment if raw dataset is too large to commit
+# data/raw/
+
+# Torch / models (adjust if tracking separately)
+runs/
+checkpoints/
+*.pt
+*.pth
